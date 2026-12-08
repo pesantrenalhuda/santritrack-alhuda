@@ -1,8 +1,9 @@
-# SantriTrack — PPTQ AL-HUDA Tasikmalaya (v2.2)
+# SantriTrack — PPTQ AL-HUDA Tasikmalaya (v2.3)
 
 Aplikasi Monitoring Perkembangan Santri (Akademik, Kesantrian, & Tahfidz).
 
-## Fitur Keamanan, RBAC & Mobile/Tablet PWA v2.2
+## Fitur Keamanan, RBAC & Mobile/Tablet PWA v2.3
+- Login Orang Tua / Wali langsung menggunakan Nomor HP terdaftar + Kata Sandi (tanpa OTP).
 - Pengaturan profil & hak akses modul SDI/Guru langsung dari Dasbor Admin Master.
 - Validasi sesi token & peran (RBAC) langsung di backend `Code.gs`.
 - Tidak ada kata sandi bawaan yang tertanam di `index.html` (aman untuk GitHub publik).
